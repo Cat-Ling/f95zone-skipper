@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         F95-Zone Skipper Ultra (EARLY AI TESTS)
 // @namespace    f95-skipper-2-aitest
-// @version      0.1.9
+// @version      0.2.0
 // @description  F95Zone /dl/ and legacy /masked/ skipper.
 // @author       Cat-Ling
 // @homepageURL  https://github.com/Cat-Ling
@@ -26,7 +26,7 @@
 
     // F95's captured XenForo handler uses 2100ms. Add a small activation
     // margin and measure from DOMContentLoaded/page discovery, not responseStart.
-    var DL_CODE_DELAY_MS = 2350;
+    var DL_CODE_DELAY_MS = 4150;
 
     var DL_FETCH_TIMEOUT_MS = 20000;
     var DL_CAPTCHA_POLL_MS = 250;
